@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john.doe@organization.com",
+    "contactNumber": "+81 234-567-8900",
+    "role": "Admin",
+    "status": "active",
+    "joinedDate": "2024-01-15",
+    "modules": ["Data Upload", "Pre-Processing", "Analysis", "Query Window"]
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane.smith@organization.com",
+    "contactNumber": "+81 234-567-8901",
+    "role": "User",
+    "status": "active",
+    "joinedDate": "2024-01-20",
+    "modules": ["Data Upload", "Analysis"]
+  },
+  {
+    "id": 3,
+    "name": "Mike Johnson",
+    "email": "mike.johnson@organization.com",
+    "contactNumber": "+81 234-567-8902",
+    "role": "User",
+    "status": "pending",
+    "joinedDate": "2024-02-01",
+    "modules": ["Data Upload", "Pre-Processing"]
+  },
+  {
+    "id": 4,
+    "name": "Sarah Williams",
+    "email": "sarah.williams@organization.com",
+    "contactNumber": "+81 234-567-8903",
+    "role": "User",
+    "status": "active",
+    "joinedDate": "2024-02-05",
+    "modules": ["Data Upload", "Analysis", "Query Window"]
+  }
+]

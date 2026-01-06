@@ -1,0 +1,170 @@
+{
+  "uploaded": [
+    {
+      "id": 1,
+      "folderName": "EXP_010123_Ba",
+      "element": "Ba",
+      "elementConcentrations": { "Ba": "100" },
+      "fileName": "Ba.txt",
+      "creationDate": "2025/01/10"
+    },
+    {
+      "id": 2,
+      "folderName": "EXP_020123_K",
+      "element": "K",
+      "elementConcentrations": { "K": "100" },
+      "fileName": "K.dat",
+      "creationDate": "2025/01/12"
+    },
+    {
+      "id": 3,
+      "folderName": "EXP_030123_Al",
+      "element": "Al",
+      "elementConcentrations": { "Al": "100" },
+      "fileName": "Al.txt",
+      "creationDate": "2025/01/15"
+    },
+    {
+      "id": 4,
+      "folderName": "EXP_040123_Zn",
+      "element": "Zn",
+      "elementConcentrations": { "Zn": "100" },
+      "fileName": "Zn.dat",
+      "creationDate": "2025/01/18"
+    },
+    {
+      "id": 5,
+      "folderName": "EXP_050123_SrFe",
+      "element": "SrFe",
+      "elementConcentrations": { "Sr": "50", "Fe": "50" },
+      "fileName": "SrFe.txt",
+      "creationDate": "2025/01/20"
+    }
+  ],
+  "raw": [
+    {
+      "id": 1,
+      "folderName": "Raw_001",
+      "element": "Ni",
+      "elementConcentrations": { "Ni": "100" },
+      "fileName": "data_001.dat",
+      "creationDate": "2025/01/19"
+    },
+    {
+      "id": 2,
+      "folderName": "Raw_002",
+      "element": "Fe",
+      "elementConcentrations": { "Fe": "100" },
+      "fileName": "data_002.dat",
+      "creationDate": "2025/01/20"
+    }
+  ],
+  "processed": [
+    {
+      "id": 1,
+      "folderName": "Processed_001",
+      "element": "Cu",
+      "elementConcentrations": { "Cu": "100" },
+      "fileName": "result_001.txt",
+      "creationDate": "2025/01/21"
+    },
+    {
+      "id": 2,
+      "folderName": "Processed_002",
+      "element": "Zn",
+      "elementConcentrations": { "Zn": "100" },
+      "fileName": "result_002.txt",
+      "creationDate": "2025/01/22"
+    }
+  ],
+  "cif": [
+    {
+      "id": 1,
+      "folderName": "Cif_001",
+      "element": "Fe",
+      "elementConcentrations": { "Fe": "100" },
+      "fileName": "structure_001.cif",
+      "creationDate": "2025/01/23"
+    },
+    {
+      "id": 2,
+      "folderName": "Cif_002",
+      "element": "Cu",
+      "elementConcentrations": { "Cu": "100" },
+      "fileName": "structure_002.cif",
+      "creationDate": "2025/01/24"
+    }
+  ],
+  "metadata": [
+    {
+      "id": 1,
+      "folderName": "Metadata_001",
+      "element": "Ni",
+      "elementConcentrations": { "Ni": "100" },
+      "fileName": "experiment_metadata.dat",
+      "creationDate": "2025/01/20"
+    },
+    {
+      "id": 2,
+      "folderName": "Metadata_002",
+      "element": "Cu",
+      "elementConcentrations": { "Cu": "100" },
+      "fileName": "sample_info.dat",
+      "creationDate": "2025/01/21"
+    }
+  ],
+  "analysis": [
+    {
+      "id": 1,
+      "folderName": "Analysis_Report_001",
+      "element": "Ni",
+      "elementConcentrations": { "Ni": "100" },
+      "fileName": "report_phases.txt",
+      "creationDate": "2025/01/21"
+    },
+    {
+      "id": 2,
+      "folderName": "Analysis_Report_002",
+      "element": "Fe",
+      "elementConcentrations": { "Fe": "100" },
+      "fileName": "analysis_summary.txt",
+      "creationDate": "2025/01/22"
+    }
+  ],
+  "recipes": [
+    {
+      "id": 1,
+      "folderName": "Recipe_001",
+      "element": "Cu",
+      "elementConcentrations": { "Cu": "100" },
+      "fileName": "recipe_copper.dat",
+      "creationDate": "2025/01/23"
+    },
+    {
+      "id": 2,
+      "folderName": "Recipe_002",
+      "element": "Fe",
+      "elementConcentrations": { "Fe": "100" },
+      "fileName": "recipe_iron.dat",
+      "creationDate": "2025/01/24"
+    }
+  ],
+  "stage": [
+    {
+      "id": 1,
+      "folderName": "Stage_001",
+      "element": "Al",
+      "elementConcentrations": { "Al": "100" },
+      "fileName": "stage_config.txt",
+      "creationDate": "2025/01/25"
+    },
+    {
+      "id": 2,
+      "folderName": "Stage_002",
+      "element": "Zn",
+      "elementConcentrations": { "Zn": "100" },
+      "fileName": "stage_setup.dat",
+      "creationDate": "2025/01/26"
+    }
+  ]
+}

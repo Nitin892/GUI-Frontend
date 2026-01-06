@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    @apply font-sans;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Remove outline from all inputs, textareas, and select elements */
+input:focus,
+textarea:focus,
+select:focus,
+button:focus {
+  outline: none !important;
+}
+
+/* Apply font from Tailwind config to react-toastify */
+.Toastify__toast,
+.Toastify__toast-body {
+  @apply font-sans !important;
+}
+
+/* Custom Scrollbar Styles */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 10px;
+  transition: background 0.2s ease;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Firefox scrollbar */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db transparent;
+}
+
+/* Primary themed scrollbar */
+.custom-scrollbar-primary::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar-primary::-webkit-scrollbar-track {
+  background: #f3f4f6;
+  border-radius: 10px;
+}
+
+.custom-scrollbar-primary::-webkit-scrollbar-thumb {
+  background: #E83F24;
+  border-radius: 10px;
+  opacity: 0.6;
+}
+
+.custom-scrollbar-primary::-webkit-scrollbar-thumb:hover {
+  background: #c43520;
+}
+
+/* Firefox scrollbar primary */
+.custom-scrollbar-primary {
+  scrollbar-width: thin;
+  scrollbar-color: #E83F24 #f3f4f6;
+}
+
+/* SimpleBar Custom Styles */
+.simplebar-scrollbar::before {
+  background-color: #d1d5db !important;
+  border-radius: 10px !important;
+  opacity: 1 !important;
+}
+
+.simplebar-scrollbar.simplebar-hover::before {
+  background-color: #9ca3af !important;
+}
+
+/* Always show scrollbar */
+.simplebar-scrollbar.simplebar-visible::before {
+  opacity: 1 !important;
+}
+
+.simplebar-track.simplebar-vertical .simplebar-scrollbar {
+  opacity: 1 !important;
+}
+
+.simplebar-track.simplebar-vertical {
+  width: 8px !important;
+  right: 2px !important;
+}
+
+.simplebar-track.simplebar-horizontal {
+  height: 8px !important;
+}
+
+.simplebar-track.simplebar-vertical .simplebar-scrollbar::before {
+  top: 2px !important;
+  bottom: 2px !important;
+  left: 1px !important;
+  right: 1px !important;
+}

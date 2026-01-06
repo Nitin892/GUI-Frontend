@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "name": "TechCorp Solutions",
+    "description": "Technology solutions provider",
+    "admin": "john.doe@techcorp.com",
+    "adminName": "John Doe",
+    "users": 24,
+    "modules": ["Upload", "Processing", "Analysis", "Query Window"],
+    "status": "active",
+    "createdDate": "2025/01/15",
+    "maxUsers": 50,
+    "storageLimit": 500
+  },
+  {
+    "id": 2,
+    "name": "DataFlow Inc",
+    "description": "Data analytics company",
+    "admin": "admin@dataflow.com",
+    "adminName": "Jane Smith",
+    "users": 18,
+    "modules": ["Upload", "Processing", "Analysis"],
+    "status": "active",
+    "createdDate": "2025/01/10",
+    "maxUsers": 30,
+    "storageLimit": 300
+  },
+  {
+    "id": 3,
+    "name": "Research Labs",
+    "description": "Scientific research organization",
+    "admin": "research@labs.org",
+    "adminName": "Bob Johnson",
+    "users": 8,
+    "modules": ["Upload", "Processing"],
+    "status": "inactive",
+    "createdDate": "2024/12/20",
+    "maxUsers": 20,
+    "storageLimit": 200
+  },
+  {
+    "id": 4,
+    "name": "Analytics Pro",
+    "description": "Professional analytics services",
+    "admin": "contact@analyticspro.com",
+    "adminName": "Alice Williams",
+    "users": 32,
+    "modules": ["Upload", "Processing", "Analysis", "Query Window"],
+    "status": "active",
+    "createdDate": "2025/01/08",
+    "maxUsers": 50,
+    "storageLimit": 600
+  }
+]

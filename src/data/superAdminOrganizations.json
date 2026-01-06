@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "organizationName": "Tech Corp",
+    "senderName": "Tech Corp Communications",
+    "organizationContactNumber": "+81 (555) 123-4567",
+    "organizationAddress": "123 Tech Street, Silicon Valley, CA 94025, USA",
+    "admins": [
+      { "name": "Alice Brown", "email": "alice@techcorp.com" },
+      { "name": "John Smith", "email": "john@techcorp.com" }
+    ],
+    "users": 15,
+    "modules": ["Data Upload", "Pre-Processing", "Analysis"],
+    "status": "Active",
+    "createdDate": "2024-01-15",
+    "usersList": [
+      { "id": 1, "name": "James Wilson", "email": "james.w@techcorp.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing", "Analysis"] },
+      { "id": 2, "name": "Emily Davis", "email": "emily.d@techcorp.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] },
+      { "id": 3, "name": "Michael Chen", "email": "michael.c@techcorp.com", "role": "admin", "status": "Active", "modules": ["Data Upload", "Pre-Processing", "Analysis"] },
+      { "id": 4, "name": "Sarah Miller", "email": "sarah.m@techcorp.com", "role": "user", "status": "Active", "modules": ["Pre-Processing", "Analysis"] },
+      { "id": 5, "name": "David Lee", "email": "david.l@techcorp.com", "role": "admin", "status": "Inactive", "modules": ["Data Upload", "Analysis"] }
+    ]
+  },
+  {
+    "id": 2,
+    "organizationName": "Data Solutions Inc",
+    "senderName": "Data Solutions Team",
+    "organizationContactNumber": "+81 (555) 234-5678",
+    "organizationAddress": "456 Data Avenue, New York, NY 10001, USA",
+    "admins": [
+      { "name": "Bob Wilson", "email": "bob@datasolutions.com" }
+    ],
+    "users": 8,
+    "modules": ["Data Upload", "Analysis", "Query Window"],
+    "status": "Active",
+    "createdDate": "2024-01-10",
+    "usersList": [
+      { "id": 1, "name": "Anna Johnson", "email": "anna.j@datasolutions.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] },
+      { "id": 2, "name": "Tom Brown", "email": "tom.b@datasolutions.com", "role": "admin", "status": "Active", "modules": ["Data Upload", "Analysis", "Query Window"] },
+      { "id": 3, "name": "Lisa White", "email": "lisa.w@datasolutions.com", "role": "user", "status": "Active", "modules": ["Analysis", "Query Window"] }
+    ]
+  },
+  {
+    "id": 3,
+    "organizationName": "Innovation Labs",
+    "senderName": "Innovation Labs HR",
+    "organizationContactNumber": "+81 (555) 345-6789",
+    "organizationAddress": "789 Innovation Blvd, Boston, MA 02101, USA",
+    "admins": [
+      { "name": "Carol Davis", "email": "carol@innovationlabs.com" },
+      { "name": "Steve Martin", "email": "steve@innovationlabs.com" }
+    ],
+    "users": 12,
+    "modules": ["Data Upload", "Pre-Processing", "Analysis", "Query Window"],
+    "status": "Active",
+    "createdDate": "2024-02-01",
+    "usersList": [
+      { "id": 1, "name": "Kevin Lee", "email": "kevin.l@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 2, "name": "Rachel Green", "email": "rachel.g@innovationlabs.com", "role": "admin", "status": "Active", "modules": ["Data Upload", "Pre-Processing", "Analysis", "Query Window"] },
+      { "id": 3, "name": "Mark Taylor", "email": "mark.t@innovationlabs.com", "role": "user", "status": "Inactive", "modules": ["Analysis"] }
+    ]
+  },
+  {
+    "id": 4,
+    "organizationName": "Global Systems",
+    "senderName": "Global Systems Admin",
+    "organizationContactNumber": "+81 (555) 456-7890",
+    "organizationAddress": "321 Global Way, Chicago, IL 60601, USA",
+    "admins": [
+      { "name": "Diana Prince", "email": "diana@globalsystems.com" }
+    ],
+    "users": 20,
+    "modules": ["Data Upload", "Pre-Processing"],
+    "status": "Inactive",
+    "createdDate": "2023-12-20",
+    "usersList": [
+      { "id": 1, "name": "Peter Parker", "email": "peter.p@globalsystems.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 2, "name": "Mary Jane", "email": "mary.j@globalsystems.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] }
+    ]
+  }
+]

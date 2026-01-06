@@ -1,0 +1,10 @@
+{
+  "pendingRequests": 12,
+  "totalIndividualUsers": 45,
+  "userDashboard": {
+    "totalUploadedFiles": 156,
+    "rawFiles": 45,
+    "processedFiles": 89,
+    "fileAnalyzed": 72
+  }
+}

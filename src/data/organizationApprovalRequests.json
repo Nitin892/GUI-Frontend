@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "organizationName": "Tech Corp",
+    "senderName": "Tech Corp Communications",
+    "organizationContactNumber": "+81 (555) 123-4567",
+    "organizationAddress": "123 Tech Street, Silicon Valley, CA 94025, USA",
+    "admins": [
+      { "name": "Alice Brown", "email": "alice@techcorp.com" },
+      { "name": "John Smith", "email": "john@techcorp.com" }
+    ],
+    "users": 15,
+    "usersList": [
+      { "id": 1, "name": "James Wilson", "email": "james.w@techcorp.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing", "Analysis"] },
+      { "id": 2, "name": "Emily Davis", "email": "emily.d@techcorp.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] },
+      { "id": 3, "name": "Michael Chen", "email": "michael.c@techcorp.com", "role": "admin", "status": "Active", "modules": ["Data Upload", "Pre-Processing", "Analysis"] },
+      { "id": 4, "name": "Sarah Miller", "email": "sarah.m@techcorp.com", "role": "user", "status": "Active", "modules": ["Pre-Processing", "Analysis"] },
+      { "id": 5, "name": "David Lee", "email": "david.l@techcorp.com", "role": "admin", "status": "Inactive", "modules": ["Data Upload", "Analysis"] },
+      { "id": 6, "name": "Jessica Taylor", "email": "jessica.t@techcorp.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 7, "name": "Robert Brown", "email": "robert.b@techcorp.com", "role": "user", "status": "Active", "modules": ["Pre-Processing"] },
+      { "id": 8, "name": "Linda Garcia", "email": "linda.g@techcorp.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 9, "name": "Christopher Martinez", "email": "chris.m@techcorp.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] },
+      { "id": 10, "name": "Amanda Johnson", "email": "amanda.j@techcorp.com", "role": "user", "status": "Active", "modules": ["Analysis"] },
+      { "id": 11, "name": "Daniel Anderson", "email": "daniel.a@techcorp.com", "role": "admin", "status": "Active", "modules": ["Data Upload", "Pre-Processing", "Analysis"] },
+      { "id": 12, "name": "Michelle White", "email": "michelle.w@techcorp.com", "role": "user", "status": "Inactive", "modules": ["Pre-Processing", "Analysis"] },
+      { "id": 13, "name": "Kevin Harris", "email": "kevin.h@techcorp.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing", "Analysis"] },
+      { "id": 14, "name": "Laura Thompson", "email": "laura.t@techcorp.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] },
+      { "id": 15, "name": "Brian Clark", "email": "brian.c@techcorp.com", "role": "admin", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] }
+    ],
+    "status": "pending",
+    "modules": ["Data Upload", "Pre-Processing", "Analysis"],
+    "registeredDate": "2024-01-15"
+  },
+  {
+    "id": 2,
+    "organizationName": "Innovation Labs",
+    "senderName": "Innovation Labs Team",
+    "organizationContactNumber": "+81 (555) 234-5678",
+    "organizationAddress": "456 Innovation Drive, San Francisco, CA 94105, USA",
+    "admins": [
+      { "name": "Bob Wilson", "email": "bob@innovationlabs.com" },
+      { "name": "Sarah Johnson", "email": "sarah@innovationlabs.com" },
+      { "name": "Mike Brown", "email": "mike@innovationlabs.com" },
+      { "name": "Jessica Martinez", "email": "jessica@innovationlabs.com" }
+    ],
+    "users": 25,
+    "usersList": [
+      { "id": 1, "name": "Alex Turner", "email": "alex.t@innovationlabs.com", "role": "admin", "status": "Active", "modules": ["Data Upload", "Pre-Processing", "Analysis", "Query Window"] },
+      { "id": 2, "name": "Sophia Martinez", "email": "sophia.m@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Analysis", "Query Window"] },
+      { "id": 3, "name": "Ryan Cooper", "email": "ryan.c@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 4, "name": "Emma Watson", "email": "emma.w@innovationlabs.com", "role": "admin", "status": "Active", "modules": ["Analysis", "Query Window"] },
+      { "id": 5, "name": "Oliver King", "email": "oliver.k@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Pre-Processing", "Query Window"] },
+      { "id": 6, "name": "Isabella Scott", "email": "isabella.s@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 7, "name": "Lucas Adams", "email": "lucas.a@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 8, "name": "Mia Nelson", "email": "mia.n@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Analysis"] },
+      { "id": 9, "name": "Ethan Hill", "email": "ethan.h@innovationlabs.com", "role": "user", "status": "Inactive", "modules": ["Data Upload", "Analysis"] },
+      { "id": 10, "name": "Ava Green", "email": "ava.g@innovationlabs.com", "role": "admin", "status": "Active", "modules": ["Analysis", "Query Window"] },
+      { "id": 11, "name": "Noah Baker", "email": "noah.b@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 12, "name": "Charlotte Lewis", "email": "charlotte.l@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Analysis", "Query Window"] },
+      { "id": 13, "name": "Liam Young", "email": "liam.y@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 14, "name": "Amelia Hall", "email": "amelia.h@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] },
+      { "id": 15, "name": "Mason Allen", "email": "mason.a@innovationlabs.com", "role": "admin", "status": "Active", "modules": ["Pre-Processing", "Query Window"] },
+      { "id": 16, "name": "Harper Wright", "email": "harper.w@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing", "Analysis"] },
+      { "id": 17, "name": "Logan Walker", "email": "logan.w@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Analysis"] },
+      { "id": 18, "name": "Evelyn Moore", "email": "evelyn.m@innovationlabs.com", "role": "admin", "status": "Active", "modules": ["Analysis", "Query Window"] },
+      { "id": 19, "name": "Jackson Taylor", "email": "jackson.t@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 20, "name": "Abigail Anderson", "email": "abigail.a@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Analysis", "Query Window"] },
+      { "id": 21, "name": "Aiden Thomas", "email": "aiden.t@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 22, "name": "Emily Jackson", "email": "emily.j@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Analysis", "Query Window"] },
+      { "id": 23, "name": "Sebastian White", "email": "sebastian.w@innovationlabs.com", "role": "user", "status": "Inactive", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 24, "name": "Madison Harris", "email": "madison.h@innovationlabs.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] },
+      { "id": 25, "name": "Jack Martin", "email": "jack.m@innovationlabs.com", "role": "admin", "status": "Active", "modules": ["Pre-Processing", "Query Window"] }
+    ],
+    "status": "approved",
+    "modules": ["Data Upload", "Pre-Processing", "Analysis", "Query Window"],
+    "registeredDate": "2024-01-14"
+  },
+  {
+    "id": 3,
+    "organizationName": "Data Systems Inc",
+    "senderName": "Data Systems Support",
+    "organizationContactNumber": "+81 (555) 345-6789",
+    "organizationAddress": "789 Data Boulevard, Austin, TX 78701, USA",
+    "admins": [{ "name": "Carol Davis", "email": "carol@datasystems.com" }],
+    "users": 8,
+    "usersList": [
+      { "id": 1, "name": "Thomas Roberts", "email": "thomas.r@datasystems.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 2, "name": "Grace Phillips", "email": "grace.p@datasystems.com", "role": "admin", "status": "Active", "modules": ["Query Window"] },
+      { "id": 3, "name": "Benjamin Turner", "email": "benjamin.t@datasystems.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 4, "name": "Victoria Parker", "email": "victoria.p@datasystems.com", "role": "user", "status": "Active", "modules": ["Query Window"] },
+      { "id": 5, "name": "Samuel Evans", "email": "samuel.e@datasystems.com", "role": "admin", "status": "Inactive", "modules": ["Data Upload", "Query Window"] },
+      { "id": 6, "name": "Lily Edwards", "email": "lily.e@datasystems.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 7, "name": "Henry Collins", "email": "henry.c@datasystems.com", "role": "user", "status": "Active", "modules": ["Query Window"] },
+      { "id": 8, "name": "Zoey Stewart", "email": "zoey.s@datasystems.com", "role": "user", "status": "Active", "modules": ["Data Upload"] }
+    ],
+    "status": "rejected",
+    "modules": ["Data Upload", "Query Window"],
+    "registeredDate": "2024-01-13"
+  },
+  {
+    "id": 4,
+    "organizationName": "Global Solutions Ltd",
+    "senderName": "Global Solutions Notifications",
+    "organizationContactNumber": "+81 (555) 456-7890",
+    "organizationAddress": "321 Global Plaza, New York, NY 10001, USA",
+    "admins": [
+      { "name": "David Chen", "email": "david@globalsolutions.com" },
+      { "name": "Lisa Wang", "email": "lisa@globalsolutions.com" }
+    ],
+    "users": 32,
+    "usersList": [
+      { "id": 1, "name": "User 1", "email": "user1@globalsolutions.com", "role": "admin", "status": "Inactive", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 2, "name": "User 2", "email": "user2@globalsolutions.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 3, "name": "User 3", "email": "user3@globalsolutions.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 4, "name": "User 4", "email": "user4@globalsolutions.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 5, "name": "User 5", "email": "user5@globalsolutions.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 6, "name": "User 6", "email": "user6@globalsolutions.com", "role": "admin", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 7, "name": "User 7", "email": "user7@globalsolutions.com", "role": "user", "status": "Inactive", "modules": ["Data Upload"] },
+      { "id": 8, "name": "User 8", "email": "user8@globalsolutions.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] }
+    ],
+    "status": "pending",
+    "modules": ["Data Upload", "Pre-Processing"],
+    "registeredDate": "2024-01-12"
+  },
+  {
+    "id": 5,
+    "organizationName": "Digital Innovations",
+    "senderName": "Digital Innovations Info",
+    "organizationContactNumber": "+81 (555) 567-8901",
+    "organizationAddress": "654 Digital Way, Seattle, WA 98101, USA",
+    "admins": [{ "name": "Emma Garcia", "email": "emma@digitalinnov.com" }],
+    "users": 18,
+    "usersList": [
+      { "id": 1, "name": "User 1", "email": "user1@digitalinnov.com", "role": "admin", "status": "Inactive", "modules": ["Data Upload", "Analysis", "Query Window"] },
+      { "id": 2, "name": "User 2", "email": "user2@digitalinnov.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 3, "name": "User 3", "email": "user3@digitalinnov.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] },
+      { "id": 4, "name": "User 4", "email": "user4@digitalinnov.com", "role": "user", "status": "Active", "modules": ["Analysis"] },
+      { "id": 5, "name": "User 5", "email": "user5@digitalinnov.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis", "Query Window"] }
+    ],
+    "status": "approved",
+    "modules": ["Data Upload", "Analysis", "Query Window"],
+    "registeredDate": "2024-01-11"
+  },
+  {
+    "id": 6,
+    "organizationName": "Future Tech Industries",
+    "senderName": "Future Tech Updates",
+    "organizationContactNumber": "+81 (555) 678-9012",
+    "organizationAddress": "987 Future Avenue, Boston, MA 02108, USA",
+    "admins": [
+      { "name": "Frank Martinez", "email": "frank@futuretech.com" },
+      { "name": "Angela Kim", "email": "angela@futuretech.com" }
+    ],
+    "users": 45,
+    "usersList": [
+      { "id": 1, "name": "User 1", "email": "user1@futuretech.com", "role": "admin", "status": "Inactive", "modules": ["Data Upload", "Pre-Processing", "Analysis"] },
+      { "id": 2, "name": "User 2", "email": "user2@futuretech.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 3, "name": "User 3", "email": "user3@futuretech.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 4, "name": "User 4", "email": "user4@futuretech.com", "role": "user", "status": "Active", "modules": ["Pre-Processing"] },
+      { "id": 5, "name": "User 5", "email": "user5@futuretech.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing", "Analysis"] }
+    ],
+    "status": "pending",
+    "modules": ["Data Upload", "Pre-Processing", "Analysis"],
+    "registeredDate": "2024-01-10"
+  },
+  {
+    "id": 7,
+    "organizationName": "Smart Analytics Co",
+    "senderName": "Smart Analytics Alerts",
+    "organizationContactNumber": "+81 (555) 789-0123",
+    "organizationAddress": "147 Analytics Circle, Chicago, IL 60601, USA",
+    "admins": [
+      { "name": "Grace Lee", "email": "grace@smartanalytics.com" },
+      { "name": "Tom Wilson", "email": "tom@smartanalytics.com" }
+    ],
+    "users": 12,
+    "usersList": [
+      { "id": 1, "name": "User 1", "email": "user1@smartanalytics.com", "role": "admin", "status": "Inactive", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 2, "name": "User 2", "email": "user2@smartanalytics.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 3, "name": "User 3", "email": "user3@smartanalytics.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 4, "name": "User 4", "email": "user4@smartanalytics.com", "role": "user", "status": "Active", "modules": ["Pre-Processing"] },
+      { "id": 5, "name": "User 5", "email": "user5@smartanalytics.com", "role": "user", "status": "Inactive", "modules": ["Data Upload", "Pre-Processing"] }
+    ],
+    "status": "rejected",
+    "modules": ["Data Upload", "Pre-Processing"],
+    "registeredDate": "2024-01-09"
+  },
+  {
+    "id": 8,
+    "organizationName": "Cloud Computing Services",
+    "senderName": "Cloud Services Notifications",
+    "organizationContactNumber": "+81 (555) 890-1234",
+    "organizationAddress": "258 Cloud Lane, Denver, CO 80202, USA",
+    "admins": [{ "name": "Henry Taylor", "email": "henry@cloudcomputing.com" }],
+    "users": 28,
+    "usersList": [
+      { "id": 1, "name": "User 1", "email": "user1@cloudcomputing.com", "role": "admin", "status": "Inactive", "modules": ["Data Upload", "Analysis"] },
+      { "id": 2, "name": "User 2", "email": "user2@cloudcomputing.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 3, "name": "User 3", "email": "user3@cloudcomputing.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] },
+      { "id": 4, "name": "User 4", "email": "user4@cloudcomputing.com", "role": "user", "status": "Active", "modules": ["Analysis"] },
+      { "id": 5, "name": "User 5", "email": "user5@cloudcomputing.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] }
+    ],
+    "status": "approved",
+    "modules": ["Data Upload", "Analysis"],
+    "registeredDate": "2024-01-08"
+  },
+  {
+    "id": 9,
+    "organizationName": "Cyber Security Experts",
+    "senderName": "CyberSec Alerts",
+    "organizationContactNumber": "+81 (555) 901-2345",
+    "organizationAddress": "369 Security Street, Washington, DC 20001, USA",
+    "admins": [
+      { "name": "Irene Rodriguez", "email": "irene@cybersec.com" },
+      { "name": "Kevin Park", "email": "kevin@cybersec.com" }
+    ],
+    "users": 22,
+    "usersList": [
+      { "id": 1, "name": "User 1", "email": "user1@cybersec.com", "role": "admin", "status": "Inactive", "modules": ["Data Upload", "Analysis"] },
+      { "id": 2, "name": "User 2", "email": "user2@cybersec.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 3, "name": "User 3", "email": "user3@cybersec.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] },
+      { "id": 4, "name": "User 4", "email": "user4@cybersec.com", "role": "user", "status": "Active", "modules": ["Analysis"] },
+      { "id": 5, "name": "User 5", "email": "user5@cybersec.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Analysis"] }
+    ],
+    "status": "pending",
+    "modules": ["Data Upload", "Analysis"],
+    "registeredDate": "2024-01-07"
+  },
+  {
+    "id": 10,
+    "organizationName": "AI Research Group",
+    "senderName": "AI Research Updates",
+    "organizationContactNumber": "+81 (555) 012-3456",
+    "organizationAddress": "741 Research Parkway, Palo Alto, CA 94301, USA",
+    "admins": [
+      { "name": "Jack Thompson", "email": "jack@airesearch.com" },
+      { "name": "Nina Patel", "email": "nina@airesearch.com" },
+      { "name": "Omar Hassan", "email": "omar@airesearch.com" },
+      { "name": "Sophia Chen", "email": "sophia@airesearch.com" },
+      { "name": "Ryan Kumar", "email": "ryan@airesearch.com" }
+    ],
+    "users": 35,
+    "usersList": [
+      { "id": 1, "name": "User 1", "email": "user1@airesearch.com", "role": "admin", "status": "Inactive", "modules": ["Data Upload", "Pre-Processing", "Analysis", "Query Window"] },
+      { "id": 2, "name": "User 2", "email": "user2@airesearch.com", "role": "user", "status": "Active", "modules": ["Data Upload"] },
+      { "id": 3, "name": "User 3", "email": "user3@airesearch.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing"] },
+      { "id": 4, "name": "User 4", "email": "user4@airesearch.com", "role": "user", "status": "Active", "modules": ["Pre-Processing", "Analysis"] },
+      { "id": 5, "name": "User 5", "email": "user5@airesearch.com", "role": "user", "status": "Active", "modules": ["Data Upload", "Pre-Processing", "Analysis", "Query Window"] }
+    ],
+    "status": "approved",
+    "modules": ["Data Upload", "Pre-Processing", "Analysis", "Query Window"],
+    "registeredDate": "2024-01-06"
+  }
+]

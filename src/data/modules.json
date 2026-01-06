@@ -1,0 +1,14 @@
+{
+  "availableModules": [
+    "Data Upload",
+    "Pre-Processing",
+    "Analysis",
+    "Query Window"
+  ],
+  "navigationModules": [
+    { "name": "Upload", "path": "/upload", "icon": "Upload" },
+    { "name": "Processing", "path": "/processed", "icon": "Settings" },
+    { "name": "Analysis", "path": "/analysis", "icon": "BarChart2" },
+    { "name": "Query Window", "path": "/query", "icon": "Search" }
+  ]
+}

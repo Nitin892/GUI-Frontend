@@ -1,0 +1,21 @@
+//Num of data, [num of multidetectors(max 4):0: 1 column,not other parameters],[shift for each multidetectors: obligatory, if previous >0],[coefficient to multiply incomimg data: optional]
+1 6 0.0 8.002 16.003 24.005 32.0 40.005 48.0
+//signal and background file name
+35V31E.dat BG.dat
+//other param for v12 or later
+//Number of element species
+3
+//atomic number, concentration, mu/rho, df and ddf of each species
+27 0.6 0.114E+01 -0.0113 0.0843
+78 2.6 0.354E+01 -2.3684 0.9764
+6 96.8 0.185E+00 -0.0025 0.0001
+//incident energy[keV]
+61.19
+//density of sample [g/cm3]
+1.45
+// {1:Flat Plate 2:Cylindrical with traditional background correction 21:Cylindrical with raytracing absorption correction} {Thickness or Diameter [cm]}
+2 0.1
+//Total Mass Attenuation Coefficient [cm^2/g]
+0.0
+//polarization factor
+0.0
